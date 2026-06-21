@@ -1,0 +1,446 @@
+Create a world-class, fully animated, premium educational website for **National Coaching Academy (NCA), Mardan, Pakistan**. The website should instantly create trust among students and parents, increase admissions, and position NCA as one of the leading coaching academies in Mardan.
+
+### Brand Information
+
+Institution Name:
+National Coaching Academy (NCA)
+
+Short Name:
+NCA Mardan
+
+Location:
+Korugh Choke, Mill Bypass Road, Mardan, Pakistan
+
+Contact Numbers:
++92 311 1309121
++92 300 5369121
+
+Email:
+[zawarchemical123@gmail.com](mailto:zawarchemical123@gmail.com)
+
+Social Media:
+Facebook (Working Link)
+YouTube Channel (Working Link)
+
+All social media icons must be clickable and open in a new tab.
+
+---
+
+## Design Vision
+
+Create a modern educational brand website inspired by top international learning platforms.
+
+Style:
+
+* Ultra Modern
+* Fully Animated
+* Mobile First
+* Premium UI/UX
+* Smooth Navigation
+* Fast Loading
+* Interactive Design
+* Professional Educational Theme
+
+The website should feel expensive, trustworthy, and futuristic.
+
+---
+
+## Color Palette
+
+Primary:
+Royal Blue (#2563EB)
+
+Secondary:
+Electric Indigo (#4F46E5)
+
+Accent:
+Bright Cyan (#06B6D4)
+
+Success:
+Emerald Green (#10B981)
+
+Background:
+White (#FFFFFF)
+
+Dark Sections:
+Navy (#0F172A)
+
+Use modern gradients throughout the website.
+
+---
+
+## Typography
+
+Headings:
+Montserrat ExtraBold
+
+Sub Headings:
+Poppins SemiBold
+
+Body Text:
+Inter Regular
+
+Buttons:
+Montserrat Bold
+
+Large hero typography with strong visual hierarchy.
+
+---
+
+## Website Animations
+
+Add premium animations throughout:
+
+* Floating educational particles
+* Animated books
+* Floating graduation caps
+* Academic icons moving slowly
+* Scroll reveal effects
+* Glassmorphism cards
+* Smooth page transitions
+* Animated counters
+* Hover effects
+* Parallax sections
+* Section fade-in animations
+* Dynamic background gradients
+* Smooth section scrolling
+
+Every section should feel alive.
+
+---
+
+# Hero Section
+
+Full-screen hero section.
+
+Background:
+Modern classroom environment with successful students.
+
+Floating Elements:
+Books
+Graduation Caps
+Physics Formulas
+Mathematics Symbols
+Educational Graphics
+
+Headline:
+
+"Shape Your Future With Excellence"
+
+Subheadline:
+
+Providing quality coaching, expert guidance, and proven academic success for students aiming higher.
+
+Buttons:
+
+Apply For Admission
+
+Explore Programs
+
+Watch Success Stories
+
+Add animated statistics below hero:
+
+500+ Students Trained
+
+95% Success Rate
+
+50+ Top Achievers
+
+1000+ Classes Conducted
+
+---
+
+# About NCA
+
+Modern split layout.
+
+About Content:
+
+National Coaching Academy is committed to academic excellence through experienced faculty, structured learning, regular assessments, and student-focused teaching methods.
+
+Highlights:
+
+Experienced Teachers
+
+Exam-Oriented Preparation
+
+Individual Student Attention
+
+Weekly Assessments
+
+Career Guidance
+
+Academic Excellence
+
+---
+
+# Programs Section
+
+Premium animated cards.
+
+Programs:
+
+Matric Classes
+
+FSc Pre-Medical
+
+FSc Pre-Engineering
+
+ICS
+
+ICOM
+
+Intermediate Programs
+
+Entry Test Preparation
+
+Physics Special Sessions
+
+Mathematics Excellence Program
+
+Spoken English Classes
+
+Academic Coaching
+
+Each card should have modern hover animations.
+
+---
+
+# Faculty Excellence Section
+
+Create premium faculty cards.
+
+Feature:
+
+Qualified Teachers
+
+Subject Specialists
+
+Experienced Mentors
+
+Interactive Learning
+
+Mention:
+
+"Expert Faculty Dedicated To Student Success"
+
+---
+
+# Why Choose NCA
+
+Animated icon cards.
+
+Features:
+
+Qualified Faculty
+
+Personal Attention
+
+Modern Teaching Methods
+
+Weekly Tests
+
+Performance Tracking
+
+Affordable Education
+
+Motivational Environment
+
+Career Counseling
+
+Student Support
+
+---
+
+# Student Success Stories
+
+Modern testimonial carousel.
+
+Featured Review:
+
+"The academy provides a conducive environment for learning, with dedicated faculty members who go above and beyond to ensure student success."
+
+Mention:
+
+Professor Zahir Shah – Physics Specialist
+
+Show:
+★★★★★ Reviews
+
+Auto sliding testimonials.
+
+---
+
+# Results & Achievements
+
+Animated counters.
+
+95% Success Rate
+
+500+ Students
+
+50+ High Achievers
+
+1000+ Academic Sessions
+
+100+ Admission Success Stories
+
+Counter animation on scroll.
+
+---
+
+# Gallery Section
+
+Masonry layout gallery.
+
+Categories:
+
+Classrooms
+
+Faculty Sessions
+
+Student Activities
+
+Academic Events
+
+Achievements
+
+Use smooth image previews.
+
+---
+
+# Admission Process
+
+Modern animated timeline.
+
+Step 1:
+Contact NCA
+
+Step 2:
+Academic Counseling
+
+Step 3:
+Admission Registration
+
+Step 4:
+Join Classes
+
+Step 5:
+Achieve Success
+
+---
+
+# YouTube Integration Section
+
+Embed latest videos from NCA YouTube channel.
+
+Create attractive video cards.
+
+Show:
+
+Lectures
+
+Student Success Stories
+
+Educational Tips
+
+Academy Highlights
+
+---
+
+# Contact Section
+
+Professional admission inquiry form.
+
+Fields:
+
+Student Name
+
+Parent Name
+
+Phone Number
+
+Email Address
+
+Program Selection
+
+Message
+
+Button:
+
+"Submit Admission Request"
+
+Professional validation and success animation.
+
+---
+
+# Location Section
+
+Interactive Google Map.
+
+Address:
+
+Korugh Choke, Mill Bypass Road, Mardan, Pakistan
+
+Click To Call buttons.
+
+Directions Button.
+
+---
+
+# Footer
+
+Quick Links
+
+Programs
+
+Admissions
+
+Contact Information
+
+YouTube Link
+
+Facebook Link
+
+Location
+
+Copyright
+
+---
+
+# Extra Premium Features
+
+Sticky Glassmorphism Navbar
+
+Dark Mode Toggle
+
+Mobile Optimized Design
+
+SEO Optimized Structure
+
+Lightning Fast Loading
+
+Accessibility Optimized
+
+Professional UI Components
+
+Smooth Section Navigation
+
+No Blinking WhatsApp Button
+
+Modern Educational Dashboard Feel
+
+Premium Hover Effects
+
+Fully Responsive On:
+Mobile
+Tablet
+Laptop
+Desktop
+
+---
+
+Final Goal:
+
+The website should look like a premium international coaching academy website that immediately impresses parents and students, builds trust within seconds, increases admissions, and feels significantly more modern than any typical academy website in Pakistan.
